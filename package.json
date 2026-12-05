@@ -1,0 +1,25 @@
+{
+  "name": "hillbound-desktop",
+  "version": "1.0.0",
+  "description": "Hillbound — a local-first desktop offroad hill-climbing game",
+  "main": "main.js",
+  "author": "VeenTash Game",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.veentash.hillbound",
+    "productName": "Hillbound",
+    "files": ["index.html", "main.js", "package.json"],
+    "directories": {"output": "release"},
+    "win": {"target": ["nsis", "zip"]},
+    "mac": {"target": ["dmg", "zip"]},
+    "linux": {"target": ["AppImage", "deb"]}
+  }
+}
